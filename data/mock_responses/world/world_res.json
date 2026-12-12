@@ -2,6 +2,7 @@
   "date": "2026-05-03-192134",
   "terrain": {
     "algorithm": {
+      "date": "2026-10-22-181056",
       "name": "diamond_square",
       "params": {
         "n": 8,
@@ -66591,8 +66592,13 @@
         "metadata": {
           "algorithm": "l_system",
           "type": "determinist",
-          "iterations": 3,
           "size": 112
+        },
+        "genes": {
+          "lsys_id": "dense_bush",
+          "iterations": 3,
+          "seed": null,
+          "weight": 2
         },
         "variants": [
           {
@@ -66628,7 +66634,6 @@
         "metadata": {
           "algorithm": "l_system",
           "type": "determinist",
-          "iterations": 4,
           "size": 482
         },
         "variants": [
@@ -66652,7 +66657,6 @@
         "metadata": {
           "algorithm": "l_system",
           "type": "determinist",
-          "iterations": 3,
           "size": 621
         },
         "variants": [

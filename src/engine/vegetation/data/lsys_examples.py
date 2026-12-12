@@ -131,7 +131,7 @@ lsys_sto_a2 = {
     "axiom": "FL"
 }
 
-symetrical_tree_3d = {
+symmetrical_tree_3d = {
     "Stochastic": False,
     "ruleset": {
         "F": [("F[^X]//////[^XL]//////[^XL]", 1)],        
@@ -178,7 +178,7 @@ fine_herb_3d = {
 }
 
 lsys_dataset = {
-    "symetrical_tree": symetrical_tree_3d,
+    "symmetrical_tree": symmetrical_tree_3d,
     "dense_bush": dense_bush_3d,
     "dense_bush_sto": dense_bush_sto_3d,
     "fine_herb": fine_herb_3d

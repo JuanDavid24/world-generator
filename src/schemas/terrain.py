@@ -7,6 +7,7 @@ class PerlinParams(BaseModel):
   octaves: int | None = 1
   persistence: float | None = 0.5
   lacunarity: float | None = 2
+  normalized: bool = False
   
 class DiamondSquareParams(BaseModel): 
   seed: int | None = None
@@ -14,3 +15,4 @@ class DiamondSquareParams(BaseModel):
   initial_corners: list[float] | None = None
   roughness: float | None = 1.0
   wrap: bool | None = False
+  normalized: bool = False

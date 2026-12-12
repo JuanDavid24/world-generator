@@ -1,8 +1,7 @@
-from engine.terrain.diamond_square import diamond_square as ds
 from engine.world.spawner import SpawnParams, Spawner
 from engine.world.vegetation_assembler import VegetationAssembler
 from engine.world.vegetation_prototyper import VegetationPrototyper
-from services.terrain import get_perlin_map, process_perlin_terrain, process_diamond_square_terrain
+from services.terrain import get_perlin_map, process_perlin_terrain, get_diamond_square_map, process_diamond_square_terrain
 from schemas.world import VegetationParams
 from src.utils.logger import format_terrain_data
 
@@ -25,7 +24,7 @@ def process_world_terrain(terrain_args):
     if t_algorithm == "perlin_noise":
         terrain, seed = get_perlin_map(**terrain_args["params"])
     elif t_algorithm == "diamond_square":
-        terrain, seed, cs = ds(**terrain_args["params"])
+        terrain, seed, cs = get_diamond_square_map(**terrain_args["params"])
         # update terrain params
         terrain_args["params"]["size"] = 2 ** terrain_args["params"]["n"] + 1
         terrain_args["params"]["initial_corners"] = cs
